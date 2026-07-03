@@ -1,0 +1,19 @@
+# Archives and large backup files
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+
+# Local/private SSH or cloud keys
+linuspass.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# Temporary files
+result_manual_check.txt
+root-cron-backup.txt
+
+# Local test folders
+data/
+backup/
